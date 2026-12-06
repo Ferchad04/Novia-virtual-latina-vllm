@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Entornos y variables locales
+.env
+.venv/
+venv/
+env/
+
+# Pesos de modelos, checkpoints y cachés
+outputs/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.gguf
+*.ckpt
+
+# Datos generados localmente
+data/out/
+*.jsonl
+
+# Logs y sistema
+*.log
+.DS_Store
+Thumbs.db

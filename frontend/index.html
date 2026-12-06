@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Neto, charla gamer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:wght@600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-state="neutral">
+  <main class="app">
+    <section class="stage" aria-label="Estado de ánimo de Neto">
+      <svg class="face" id="face" viewBox="0 0 240 240" role="img" aria-label="Cara de Neto, ánimo neutral">
+        <g class="head-group">
+          <rect class="head" x="26" y="30" width="188" height="188" rx="70"/>
+          <path class="mark" d="M176 46 q8 2 8 10 M196 46 q-8 2 -8 10 M176 66 q8 -2 8 -10 M196 66 q-8 -2 -8 -10"/>
+          <line class="brow brow-l" x1="58" y1="72" x2="106" y2="72"/>
+          <line class="brow brow-r" x1="134" y1="72" x2="182" y2="72"/>
+          <ellipse class="eye" cx="84" cy="108" rx="21" ry="25"/>
+          <ellipse class="eye" cx="156" cy="108" rx="21" ry="25"/>
+          <circle class="pupil" cx="84" cy="112" r="9"/>
+          <circle class="pupil" cx="156" cy="112" r="9"/>
+          <path class="mouth line m-neutral" d="M92 166 Q120 172 148 166"/>
+          <path class="mouth line m-molesto" d="M94 174 Q120 160 146 174"/>
+          <path class="mouth line m-calmado" d="M96 164 Q120 180 144 164"/>
+          <path class="mouth solid m-emocionado" d="M88 154 H152 Q152 198 120 198 Q88 198 88 154 Z"/>
+          <path class="mouth solid m-enojado" d="M90 160 Q120 146 150 160 L143 192 Q120 200 97 192 Z"/>
+        </g>
+      </svg>
+      <div class="mood">
+        <p class="mood-name" id="mood-name" aria-live="polite">Neutral</p>
+        <div class="meter" id="meter" role="meter" aria-label="Nivel de enojo" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+          <span class="meter-fill" id="meter-fill"></span>
+        </div>
+        <p class="conn" id="conn" role="status">Conectando…</p>
+      </div>
+    </section>
+
+    <section class="chat" aria-label="Conversación con Neto">
+      <header class="chat-head">
+        <div>
+          <h1>Neto</h1>
+          <p>Gamer y fan del anime. Platica con él de lo que quieras.</p>
+        </div>
+        <button type="button" class="ghost" id="reset">Reiniciar charla</button>
+      </header>
+
+      <div class="log" id="log" role="log" aria-live="polite" aria-relevant="additions text"></div>
+
+      <form class="composer" id="composer" autocomplete="off">
+        <label class="sr-only" for="input">Mensaje para Neto</label>
+        <textarea id="input" rows="1" maxlength="2000" placeholder="Escribe un mensaje…" required></textarea>
+        <button type="submit" class="send" id="send">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
